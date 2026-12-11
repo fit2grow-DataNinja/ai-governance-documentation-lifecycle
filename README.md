@@ -14,6 +14,7 @@ The process covers reusable methods, templates, framework interpretations, repos
 - [Controlled-document register](registers/controlled-document-register.md)
 - [Document change-record template](templates/document-change-record.template.md)
 - [Repository-specific process guides](repository-processes/README.md)
+- [NIST AI RMF review and change log](repository-processes/nist-ai-rmf/review-log.md)
 
 ## Repository relationships
 
