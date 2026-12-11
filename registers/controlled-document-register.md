@@ -27,6 +27,7 @@ Add one row per item or document family that needs separate impact tracking. Ini
 | DOC-LC-001 | Portfolio lifecycle and change management | process/documentation-lifecycle-and-change-management.md | Initial process | All registered repositories | First material change; topology change; periodic review | 11 December 2026 |
 | DOC-LC-002 | Controlled-document register | registers/controlled-document-register.md | Initial inventory | All registered repositories | New/retired repo; ownership/interface change | 11 December 2026 |
 | DOC-LC-003 | Document change-record template | templates/document-change-record.template.md | Initial template | Material change records | First use; process change | 11 December 2026 |
+| DOC-LC-004 | NIST AI RMF review and change log | repository-processes/nist-ai-rmf/review-log.md | Ongoing log; initial baseline entry imported | NIST inventory, matrix, assessment record, method, and affected portfolio records | Substantive NIST source/recommendation change; applied-use finding; periodic review | 11 December 2026 |
 
 ## Maintenance
 
