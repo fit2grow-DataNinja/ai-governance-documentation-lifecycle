@@ -22,7 +22,7 @@ This repository owns framework notes and interpretations, legal/framework source
 - [Documentation standards](https://github.com/fit2grow-DataNinja/ai-governance-frameworks/blob/main/governance/documentation-standards.md): source-record practice, evidence distinctions, versioning and lifecycle.
 - [Source register](https://github.com/fit2grow-DataNinja/ai-governance-frameworks/blob/main/sources/source-register.md): source inventory and review workflow.
 - [NIST documentation development approach](https://github.com/fit2grow-DataNinja/ai-governance-frameworks/blob/main/working-documents/nist-ai-rmf-documentation-development-approach.md): NIST-specific source baseline, mapping, review, application, maintenance.
-- [NIST Core inventory](https://github.com/fit2grow-DataNinja/ai-governance-frameworks/blob/main/working-documents/nist-ai-rmf-core-outcome-inventory.md) and [draft review log](https://github.com/fit2grow-DataNinja/ai-governance-frameworks/blob/main/working-documents/nist-ai-rmf-draft-review-log.md).
+- [NIST Core inventory](https://github.com/fit2grow-DataNinja/ai-governance-frameworks/blob/main/working-documents/nist-ai-rmf-core-outcome-inventory.md) remains in the source repository. Ongoing NIST review history is maintained in the central [NIST review and maintenance guide](nist-ai-rmf/README.md) and [review log](nist-ai-rmf/review-log.md).
 - [Use-case templates](https://github.com/fit2grow-DataNinja/ai-governance-frameworks/tree/main/templates).
 
 ## Central touchpoints and gaps
