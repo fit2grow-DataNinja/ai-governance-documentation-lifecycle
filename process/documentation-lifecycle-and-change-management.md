@@ -27,6 +27,14 @@ The adaptation for this portfolio is: identify controlled items and dependencies
 | Reviewer | Checks material changes for accuracy, completeness, usability, and compatibility. A solo maintainer may self-review but must record that independent review did not occur. |
 | Use-case owner / project maintainer | Decides whether a change affects active or completed project assessments and records any reassessment in the project repository. |
 
+## AI-assisted and agent-performed repository changes
+
+AI-generated recommendations and diffs are proposals. An AI assistant or agent must receive the portfolio owner's explicit prior approval before it modifies tracked repository files, creates or updates a branch, commits, opens a pull request, or publishes a change.
+
+Approval must identify the repository, the affected file or path scope, and the action authorized. Approval to inspect sources or draft a proposal in chat is not write authorization. A bounded standing authorization or waiver of prior approval applies only when the portfolio owner explicitly states its scope and conditions. Record the approval or waiver in the change record. Stop and seek approval if the actual change exceeds the authorized scope.
+
+Owner approval does not replace the required repository-owner, domain, legal, privacy, security, or reviewer checks. Approval to prepare or open a pull request does not by itself authorize merging or release unless the portfolio owner explicitly includes those actions.
+
 ## Lifecycle sequence
 
 | Step | Activity | Required output |
@@ -84,4 +92,4 @@ Trigger an unscheduled review for material source/recommendation changes, signif
 
 ## Repository boundaries
 
-This repository owns the shared lifecycle, central register, change-record template, and repository application guides. Each repository remains authoritative for its domain content. Source records stay beside the analysis they support; project records and implementation evidence stay in the solution repository. The AI Enablement Method remains the process for assessing a particular use case. Its main flowchart stays in its owning repository and will be addressed separately through its own review and agreement.
+This repository owns the shared lifecycle, central register, change-record template, and repository application guides. Each repository remains authoritative for its domain content. Source records stay beside the analysis they support; project records and implementation evidence stay in the solution repository. The AI Enablement Method remains the authority for its use-case pathways. Its repository map and diagram stay in the method repository; changes to them follow the applicable repository guide and the approval boundary above.
