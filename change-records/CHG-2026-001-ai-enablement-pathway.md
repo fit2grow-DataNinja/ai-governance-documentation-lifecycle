@@ -1,7 +1,7 @@
 # Change record — CHG-2026-001: AI Enablement Method pathway and approval boundary
 
 **Record ID:** CHG-2026-001  
-**Status:** Verified; release pending merge of the approved pull requests  
+**Status:** Closed; released 14 December 2026  
 **Change class:** Material  
 **Opened by / date:** Portfolio owner request / 14 December 2026  
 **Decision owner:** Balázs Bogda, portfolio owner  
@@ -55,17 +55,17 @@
   - `ai-enablement-method`: `README.md`, `REPOSITORY-MAP.md`, `repository-map.svg`  
   - `ai-governance-documentation-lifecycle`: `process/documentation-lifecycle-and-change-management.md`, `repository-processes/ai-enablement-method.md`, `registers/controlled-document-register.md`, this record  
   - `ai-services-portfolio`: `README.md`, `assets/ai-enablement-documentation-model.svg`
-- **New version/status/source baseline:** No semantic method version assigned; Git commits will identify the released baseline.
+- **New version/status/source baseline:** No semantic method version assigned. Released method commit: `9899ae8e1479e2529280688031fa3acb4e44cc53`; lifecycle change commit: `4aa18bdd87c046505693e5c4a888375406dd8b3d`; portfolio sync commit: `f27f8be68510af98337b1bb15fbb7c23d84b6293`.
 - **Review checks performed:** Check step labels and pilot boundary, confirm the larger-use-case pathway is not invented, align canonical and display diagrams, and review cross-repository links and dependency dispositions.
 - **Independent review or documented self-review:** Owner authorization recorded; independent review not recorded.
-- **Verification results:** Read back all changed files on the review branches. Confirmed the seven step labels and pilot boundary, absence of the former six-step sequence, explicit future status of the larger-use-case pathway and routing criteria, AI/agent approval gate, controlled-register link, and canonical/display SVG match. No software test suite was run because this is documentation-only.
+- **Verification results:** Read back the released files on `main`. Confirmed the seven step labels and pilot boundary, absence of the former six-step sequence, explicit future status of the larger-use-case pathway and routing criteria, AI/agent approval gate, controlled-register link, and canonical/display SVG match. All three pull requests merged. No software test suite was run because this is documentation-only.
 - **Affected owners notified:** Portfolio owner is the requester and decision owner; review branches and pull requests provide the review route.
 - **Project reassessments/corrections completed or assigned:** None required for existing examples for the reasons above.
 
 ## 6. Closure and follow-up
 
-- **Closure decision / date:** Remains open until the review branches are approved, merged, and the released baseline is recorded.
-- **Unresolved actions, owner, due point:** Merge/release and record final commit references — portfolio owner, after PR review.
+- **Closure decision / date:** Closed on 14 December 2026 after the method, lifecycle, and portfolio pull requests were merged and the released baselines were recorded.
+- **Unresolved actions, owner, due point:** None for this change. Developing the larger-use-case pathway and its routing criteria is separate future work, not a release blocker.
 - **Next review trigger or date:** First application of the seven-step pathway; definition of the larger-use-case pathway; or a material feedback finding.
 - **Related source records and local change logs:** Owner-provided workflow image and direction dated 14 December 2026; method local lifecycle guide; portfolio change-control process.
 - **Lessons or process/template improvement proposal:** Record exact owner approval and scope for AI-assisted repository changes; future agent command and condition schemas remain separate planned work.
@@ -74,4 +74,4 @@
 
 | Date | Version/status | Summary | Reason/source/evidence | Author/reviewer |
 |---|---|---|---|---|
-| 14 December 2026 | Approved; implementation in progress | Approved seven-step pathway, pathway boundary, lifecycle approval rule, and portfolio diagram alignment | Owner direction and attached working-approach diagram | Portfolio owner |
+| 14 December 2026 | Closed | Released seven-step pathway, pathway boundary, lifecycle approval rule, and portfolio diagram alignment | Owner direction, attached working-approach diagram, and PRs #1/#1/#2 across the three repositories | Portfolio owner |
