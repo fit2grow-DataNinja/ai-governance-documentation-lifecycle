@@ -16,11 +16,11 @@ This is the portfolio-level configuration-status view, not a duplicate of local 
 | [S02 CRM Data Quality Auditor](https://github.com/fit2grow-DataNinja/s02-crm-data-quality-auditor) | Implementation, project assessments, decisions, tests, evidence, limitations, status | README and project documentation | Method, Governance Frameworks, AI Services Portfolio |
 | [AI Governance Documentation Lifecycle](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle) | Central lifecycle process, register, change record, local application guides | This repository | All participating repositories |
 
-This initial list reflects repositories inspected for setup; add other active repositories, including the skills-based S02 variant, when confirming portfolio scope.
+This initial list reflects repositories inspected for setup and is not yet a complete inventory. Add other active repositories, including the skills-based S02 variant, when confirming portfolio scope.
 
 ## Controlled item records
 
-Add one row per item or document family that needs separate impact tracking. Initial records below cover only the central repository’s own items.
+Add one row per item or document family that needs separate impact tracking. Initial records cover central lifecycle items plus the AI Enablement Method family directly affected by CHG-2026-001; the broader portfolio inventory remains incomplete.
 
 | Item ID | Item / family | Authoritative path | Status / baseline | Dependencies | Review trigger / interval | Last checked |
 |---|---|---|---|---|---|---|
@@ -28,6 +28,7 @@ Add one row per item or document family that needs separate impact tracking. Ini
 | DOC-LC-002 | Controlled-document register | registers/controlled-document-register.md | Initial inventory | All registered repositories | New/retired repo; ownership/interface change | 11 December 2026 |
 | DOC-LC-003 | Document change-record template | templates/document-change-record.template.md | Initial template | Material change records | First use; process change | 11 December 2026 |
 | DOC-LC-004 | NIST AI RMF review and change log | repository-processes/nist-ai-rmf/review-log.md | Ongoing log; initial baseline entry imported | NIST inventory, matrix, assessment record, method, and affected portfolio records | Substantive NIST source/recommendation change; applied-use finding; periodic review | 11 December 2026 |
+| DOC-MTH-001 | AI Enablement Method pathways and repository map | [README.md](https://github.com/fit2grow-DataNinja/ai-enablement-method/blob/main/README.md); [REPOSITORY-MAP.md](https://github.com/fit2grow-DataNinja/ai-enablement-method/blob/main/REPOSITORY-MAP.md); [repository-map.svg](https://github.com/fit2grow-DataNinja/ai-enablement-method/blob/main/repository-map.svg) | Initial seven-step scoped-task/early-pilot pathway; larger-use-case pathway and routing criteria not defined; see [CHG-2026-001](../change-records/CHG-2026-001-ai-enablement-pathway.md) | Governance and readiness inputs; applied-use records; AI Services Portfolio diagram copy | Pathway, scope, decision logic, or interface change; supported applied-use lesson | 14 December 2026 |
 
 ## Maintenance
 
