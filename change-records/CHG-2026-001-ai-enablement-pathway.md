@@ -1,7 +1,7 @@
 # Change record — CHG-2026-001: AI Enablement Method pathway and approval boundary
 
 **Record ID:** CHG-2026-001  
-**Status:** Implemented on review branches; release pending pull-request review and merge  
+**Status:** Verified; release pending merge of the approved pull requests  
 **Change class:** Material  
 **Opened by / date:** Portfolio owner request / 14 December 2026  
 **Decision owner:** Balázs Bogda, portfolio owner  
@@ -45,11 +45,12 @@
 - **Decision:** Revise.
 - **Decision rationale:** The seven-step workflow matches the agreed scope and sequence. A separate future pathway avoids presenting a bounded pilot process as sufficient for larger or more complex use cases. Candidate lessons remain subject to lifecycle review and owner approval.
 - **Domain/legal/security/privacy review required?:** No external legal or framework interpretation changes. The lifecycle approval rule is a portfolio process control; domain review remains required where a future change affects domain content.
-- **Authorization and date:** Balázs Bogda explicitly approved implementation in ChatGPT on 14 December 2026.
+- **Authorization and date:** Balázs Bogda explicitly approved the repository update in ChatGPT on 14 December 2026, including implementation and release of this scoped change.
 - **Interim instruction or withdrawal needed?:** Do not describe the former six-step sequence as the current method after this change is released.
 
 ## 5. Implementation and verification
 
+- **Pull requests:** [Method pathway](https://github.com/fit2grow-DataNinja/ai-enablement-method/pull/1) · [Lifecycle record and approval boundary](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle/pull/1) · [Portfolio diagram sync](https://github.com/fit2grow-DataNinja/ai-services-portfolio/pull/2)
 - **Files/repositories changed:**  
   - `ai-enablement-method`: `README.md`, `REPOSITORY-MAP.md`, `repository-map.svg`  
   - `ai-governance-documentation-lifecycle`: `process/documentation-lifecycle-and-change-management.md`, `repository-processes/ai-enablement-method.md`, `registers/controlled-document-register.md`, this record  
@@ -57,7 +58,7 @@
 - **New version/status/source baseline:** No semantic method version assigned; Git commits will identify the released baseline.
 - **Review checks performed:** Check step labels and pilot boundary, confirm the larger-use-case pathway is not invented, align canonical and display diagrams, and review cross-repository links and dependency dispositions.
 - **Independent review or documented self-review:** Owner authorization recorded; independent review not recorded.
-- **Verification results:** Documentation-only change. No software test suite was run. Branch readback and cross-repository consistency review are to be completed before release.
+- **Verification results:** Read back all changed files on the review branches. Confirmed the seven step labels and pilot boundary, absence of the former six-step sequence, explicit future status of the larger-use-case pathway and routing criteria, AI/agent approval gate, controlled-register link, and canonical/display SVG match. No software test suite was run because this is documentation-only.
 - **Affected owners notified:** Portfolio owner is the requester and decision owner; review branches and pull requests provide the review route.
 - **Project reassessments/corrections completed or assigned:** None required for existing examples for the reasons above.
 
