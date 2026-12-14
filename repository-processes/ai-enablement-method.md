@@ -1,9 +1,15 @@
 # AI Enablement Method — local lifecycle
 
-**Maturity:** Responsibilities and intended use are documented; specific criteria, evidence model, and decision rules remain under development and validation  
+**Maturity:** Initial seven-step pathway for clearly scoped tasks and early pilots; larger-use-case pathway and routing criteria remain future work  
 **Content authority:** [AI Enablement Method](https://github.com/fit2grow-DataNinja/ai-enablement-method)
 
 The method repository owns the repeatable use-case assessment process, templates, decision logic, shared interfaces, versioning, and feedback rules. Governance and readiness repositories own their reusable inputs. Applied solution repositories own case-specific requirements, evidence, decisions, controls, tests, and limitations.
+
+## Pathway scope and change authorization
+
+The method repository defines the current seven-step pathway for clearly scoped tasks and early pilots. A separate, more robust pathway for larger or more complex use cases has not yet been defined; do not treat the current pathway as sufficient for those cases.
+
+AI assistants and agents may analyze and prepare proposals, but may not modify tracked files or create repository branches, commits, pull requests, or releases without the portfolio owner's explicit prior approval under the [central lifecycle process](../process/documentation-lifecycle-and-change-management.md). Any bounded standing authorization or waiver must be explicit and recorded.
 
 ## Local sequence
 
